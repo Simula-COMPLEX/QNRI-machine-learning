@@ -54,6 +54,10 @@ Thanks to the gradient algorithms in Qiskit Machine Learning, this includes auto
 The overall gradients computed by PyTorch during the backpropagation take into account quantum neural 
 networks, too. The flexible design also allows the building of connectors to other packages in the future.
 
+## Demo!
+https://github.com/user-attachments/assets/acda79b5-8756-4a54-b438-fb456892e476
+
+
 ## Installation and documentation
 ```bash
 git clone
